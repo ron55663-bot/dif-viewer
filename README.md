@@ -2,7 +2,7 @@
 
 # 心模 SeeMo
 
-**v1.7.1** · Designed by Ron Chen
+**v1.7.2** · Designed by Ron Chen
 
 SeeMo (心模, “heart model”; sounds like *see more*) — formerly *DIF Viewer & Converter / DIF 檢視轉檔器*.
 
@@ -30,6 +30,7 @@ Files are processed only in your own browser and are never uploaded.
 | Export: EnSite DIF 5.0, PLY (with colors), STL, VTK | 匯出：EnSite DIF 5.0、PLY（含顏色）、STL、VTK |
 | Optional removal of patient name, ID and birth date on DIF export | 匯出 DIF 時可清空病人姓名、ID、生日 |
 | Click a volume's color square to change its color (kept on export) | 點 Volume 的色塊可改顏色，匯出也用新顏色 |
+| **v1.7.2** Measurement labels (ICE and CT slices) no longer overlap: each label sits beside its line and moves to a free spot when another label is already there | **v1.7.2** 量測數字（ICE、CT 切面）不再疊在一起：數字放在線段旁，撞到別的標籤會自動換位置 |
 | **v1.7.1** The 3D preview on the CT page is now exactly the model that gets exported (same resolution and clean-up settings, same mesh); changing the resolution or clean-up option rebuilds the preview, and finer resolutions get more smoothing | **v1.7.1** CT 頁右上的 3D 預覽就是匯出的模型（同一組解析度與去雜訊設定、同一份網格）；改解析度或去雜訊選項會立即重算預覽，越精細平滑越多 |
 | **v1.7.0** CT reconstruction now opens **MRI** (left-heart contrast MRA) and JPEG 2000–compressed DICOM; MRI intensities are rescaled to CT-like values and auto-detect segments LA (with pulmonary veins), LV and aorta | **v1.7.0** CT 重組可以讀 **MRI**（左心顯影 MRA）與 JPEG 2000 壓縮的 DICOM；MRI 亮度換成類似 CT 的數值，自動辨識切出 LA（含肺靜脈）、LV、主動脈 |
 | **v1.6.1** CT auto-detect no longer joins structures across thin tissue ridges (e.g. the ridge between the LAA and the left superior PV): thin dark tissue next to fat/lung on the original CT blocks region growing, gap filling and hole filling; trabeculae inside chambers are still filled | **v1.6.1** CT 自動辨識不再越過薄的組織 ridge 把兩邊連起來（例如 LAA 與左上肺靜脈之間的 ridge）：原始 CT 上靠近脂肪／肺的薄暗組織，生長、補縫隙、補洞都不會越過；腔室內的肉柱仍照常補滿 |
